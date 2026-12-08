@@ -2,6 +2,17 @@
 
 ## From Enterprise Data to Intelligent Decision-Making
 
+
+**An AI-Powered Business Intelligence Platform with Predictive Analytics & Generative AI**
+
+[![Watch Project Demo](https://img.youtube.com/vi/OKnKqYaMBl8/maxresdefault.jpg)](https://youtu.be/OKnKqYaMBl8)
+
+### ▶️ [WATCH THE FULL PROJECT DEMONSTRATION](https://youtu.be/OKnKqYaMBl8)
+
+**Developed by Marwane El Abbadi | LPN Maroc Internship Project**
+
+</div>
+
 LPN AI BI is built around a simple principle:
 
 > **Data becomes valuable when it can be transformed into understanding, foresight and better decisions.**
