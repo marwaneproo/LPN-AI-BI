@@ -37,6 +37,7 @@ def test_summary_reports_pass_percentages_and_latency_percentiles() -> None:
             {"retrieval_pass": False, "execution_pass": True, "nonempty_pass": False, "latency_ms": 300},
         ]
     )
+    
 
     summary = eval_cli._summary(report)
 
