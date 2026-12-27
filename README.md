@@ -10,6 +10,7 @@
 ### ▶️ [WATCH THE FULL PROJECT DEMONSTRATION](https://youtu.be/OKnKqYaMBl8)
 
 **Developed by Marwane El Abbadi | LPN Maroc Internship Project**
+![Architecture LPN AI BI](docs/LPN%20AI%20BI%20architecture.jpeg)
 
 </div>
 
